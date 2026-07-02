@@ -1,0 +1,2 @@
+
+Python is a simple and powerful programming language used for web development, data science, automation, and AI. It is popular because its syntax is easy to read, which makes it a great choice for beginners and professionals alike.
